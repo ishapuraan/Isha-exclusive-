@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Isha Exclusive</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      text-align: center;
+    }
+    .container {
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #aaa;
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: block;
+      margin: 10px auto;
+      padding: 15px;
+      width: 80%;
+      max-width: 300px;
+      background: #ff2e63;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    .btn:hover {
+      background: #ff4e7a;
+    }
+    .social {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Isha Exclusive</h1>
+  <p>Private access • Premium chats • Snapchat streaks</p>
+
+  <!-- PAYMENT BUTTON -->
+  <a href="PASTE_YOUR_PAYMENT_LINK_HERE" class="btn">
+    Pay ₹1000 & Get Access
+  </a>
+
+  <!-- SOCIAL LINKS -->
+  <div class="social">
+    Instagram: @isha_puraan <br>
+    Snapchat: @isha_puraan
+  </div>
+</div>
+
+</body>
+</html>
